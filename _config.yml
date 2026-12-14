@@ -1,0 +1,16 @@
+theme: Estoque de Remédios
+title: Trabalho de EEL
+description: Cenário Atual
+O processo de trabalho atual na farmácia inicia quando o cliente chega ao balcão para comprar um medicamento e o atendente consulta o preço e a disponibilidade no sistema de vendas. Quando o remédio não está na prateleira, o atendente precisa deslocar-se até o estoque físico para verificar se há unidades na reserva. Caso não exista reserva, o cliente sai sem o produto, gerando perda de venda. Quando há unidades no depósito, a reposição é feita manualmente e anotada de forma visual em um caderno de papel — um procedimento lento, sujeito a falhas humanas e realizado apenas ao final do expediente.
+
+Como consequência, medicamentos permanecem em falta nas prateleiras por longos períodos sem que a equipe perceba que o estoque mínimo foi atingido. Além disso, por não haver integração entre as anotações em papel e o sistema, o gerente só identifica a necessidade de compra ao elaborar o pedido semanal, resultando na compra de itens desnecessários ou no esquecimento de medicamentos urgentes. Essa desconexão entre venda, baixa de estoque e aviso de reposição provoca perda de vendas, insatisfação de clientes e prejuízos com medicamentos vencidos esquecidos no fundo das prateleiras.
+
+Propõe-se o desenvolvimento de um *Sistema de Controle de Estoque e Reposição de Remédios em Farmácia* capaz de automatizar a operação diária em tempo real. O sistema deve:
+
+1. *Registrar cada venda com baixa automática* no lote correspondente do estoque no instante em que a operação ocorre.
+2. *Gerar alertas automáticos de necessidade de reposição* sempre que a quantidade de um medicamento atingir um nível mínimo pré-definido.
+3. *Fornecer ao gerente um relatório em tempo real de produtos em falta*, separando o que demanda compra urgente junto aos distribuidores do que exige apenas reposição interna da reserva para a gôndola.
+4. *Notificar o estoquista e o repositor* na chegada de novos lotes ao depósito, orientando a reposição física nas prateleiras (priorizando lotes com validade mais próxima) e registrando a baixa dessa movimentação interna.
+5. *Garantir rastreabilidade e controle de validade*, assegurando conformidade regulatória e evitando que o cliente saia sem o medicamento por falha de controle interno.
+
+---
