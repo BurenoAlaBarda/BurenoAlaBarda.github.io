@@ -7,10 +7,10 @@ Como consequência, medicamentos permanecem em falta nas prateleiras por longos 
 
 Propõe-se o desenvolvimento de um *Sistema de Controle de Estoque e Reposição de Remédios em Farmácia* capaz de automatizar a operação diária em tempo real. O sistema deve:
 
-1. *Registrar cada venda com baixa automática* no lote correspondente do estoque no instante em que a operação ocorre.
-2. *Gerar alertas automáticos de necessidade de reposição* sempre que a quantidade de um medicamento atingir um nível mínimo pré-definido.
-3. *Fornecer ao gerente um relatório em tempo real de produtos em falta*, separando o que demanda compra urgente junto aos distribuidores do que exige apenas reposição interna da reserva para a gôndola.
-4. *Notificar o estoquista e o repositor* na chegada de novos lotes ao depósito, orientando a reposição física nas prateleiras (priorizando lotes com validade mais próxima) e registrando a baixa dessa movimentação interna.
-5. *Garantir rastreabilidade e controle de validade*, assegurando conformidade regulatória e evitando que o cliente saia sem o medicamento por falha de controle interno.
+1. Registrar cada venda com baixa automática no lote correspondente do estoque no instante em que a operação ocorre.
+2. Gerar alertas automáticos de necessidade de reposição* sempre que a quantidade de um medicamento atingir um nível mínimo pré-definido.
+3. Fornecer ao gerente um relatório em tempo real de produtos em falta, separando o que demanda compra urgente junto aos distribuidores do que exige apenas reposição interna da reserva para a gôndola.
+4. Notificar o estoquista e o repositor na chegada de novos lotes ao depósito, orientando a reposição física nas prateleiras (priorizando lotes com validade mais próxima) e registrando a baixa dessa movimentação interna.
+5. Garantir rastreabilidade e controle de validade, assegurando conformidade regulatória e evitando que o cliente saia sem o medicamento por falha de controle interno.
 
 ---
